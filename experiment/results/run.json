@@ -1,0 +1,60 @@
+{
+  "started": "2026-12-09T15:16:34",
+  "args": {
+    "variants": "all",
+    "scenarios": "all",
+    "seeds": "1-15",
+    "opp_mode": "active",
+    "color": "BLUE",
+    "polarity": 1,
+    "trial_time": 9.0,
+    "hold_limit": 6.0,
+    "followup": 3.0,
+    "settle": 0.6,
+    "place_tol": 80.0,
+    "grsim": "127.0.0.1:20011",
+    "vision": "tcp://127.0.0.1:4242",
+    "manual": false,
+    "selftest": false
+  },
+  "variants": [
+    "B0",
+    "A1",
+    "A2",
+    "A3"
+  ],
+  "scenarios": [
+    "S1_open",
+    "S2_lane_blocked",
+    "S3_receiver_marked",
+    "S4_pressed_passer",
+    "S5_wing_buildup",
+    "S6_final_third",
+    "S7_central_screen",
+    "S8_long_switch"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "attack_sign": 1,
+  "ally": "B",
+  "field": {
+    "half_length": 2250.0,
+    "half_width": 1500.0,
+    "goal_half_width": 400.0
+  }
+}
